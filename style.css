@@ -1,0 +1,451 @@
+    @import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.main {
+    background-image: url("assets/img/bg.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 70vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.main .box {
+    min-height: 70vh;
+    width: 100%;
+    opacity: 0.69;
+    position: absolute;
+    top: 0;
+    background-color: black;
+    z-index: 1;
+}
+
+nav {
+    max-width: 1200px;
+    width: 90%;
+    justify-content: space-between;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    height: 62px;
+    position: relative;
+    z-index: 10;
+}
+
+nav img {
+    width: 150px;
+}
+
+nav button {}
+
+.hero {
+    font-family: "Martel Sans", sans-serif;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    z-index: 10;
+    gap: 1.5rem;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.hero>:nth-child(1) {
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-size: 2.5rem;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+
+.hero>:nth-child(3) {
+    font-weight: 400;
+    font-size: 1.25rem;
+}
+
+.separation {
+    height: 7px;
+    background-color: rgb(35, 35, 35);
+}
+
+.btn {
+    padding: 0.25rem 0.75rem;
+    color: rgb(241, 233, 233);
+    font-weight: 400;
+    background-color: rgba(0, 8, 7, 0.203) !important;
+    border: 1px solid white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-red-sm {
+    background-color: red !important;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    border: none;
+}
+
+.btn-red {
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 1.25rem;
+    padding: 0.5rem 1.5rem;
+    background-color: red !important;
+    color: white;
+    border: none;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.main input {
+    padding: 0.75rem 1rem;
+    color: white;
+    font-weight: 500;
+    font-size: 1rem;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    min-width: 300px;
+}
+
+.style {
+    color: white;
+    padding: 2rem 2.5rem 0.5rem 2.5rem;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.image-row-container {
+    position: relative;
+    width: 100%;
+    padding: 0 2.5rem;
+}
+
+.image-row {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 1.5rem;
+    padding: 1rem 0;
+}
+
+.img-box img {
+    position: relative;
+    width: 200px;
+    height: auto;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+}
+
+.img-box img:hover {
+    transform: scale(1.05);
+}
+
+.image-row::-webkit-scrollbar {
+    display: none;
+}
+
+.scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: white;
+    font-size: 1.75rem;
+    padding: 0.5rem;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 50%;
+    transition: opacity 0.3s ease, background 0.3s ease;
+    opacity: 0;
+    pointer-events: none;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-row-container:hover .scroll-btn {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.scroll-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.scroll-btn.left {
+    left: 10px;
+}
+
+.scroll-btn.right {
+    right: 10px;
+}
+
+.reasons {
+    padding: 2.5rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.reasons h2 {
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.25rem;
+}
+
+.card {
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    border-radius: 12px;
+    padding: 1.25rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 300px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card h3 {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.card p {
+    font-size: 1rem;
+    margin: 0.25rem 0;
+    color: #ccc;
+    flex-grow: 1;
+}
+
+.card img {
+    width: 50px;
+    height: auto;
+    margin-top: 1rem;
+    align-self: flex-end;
+}
+
+.faq-section {
+    width: 90%;
+    max-width: 1000px;
+    margin: 3rem auto;
+}
+
+.faq-section h2 {
+    color: white;
+    font-size: 1.8rem;
+    margin-bottom: 1.25rem;
+    text-align: center;
+}
+
+.faq {
+    color: white;
+    background-color: #303030;
+    margin: 0.5rem 0;
+    position: relative;
+}
+
+.faq input {
+    display: none;
+}
+
+.faq label {
+    display: block;
+    padding: 1.25rem;
+    cursor: pointer;
+    position: relative;
+    font-size: 1.25rem;
+}
+
+.faq label::after {
+    content: '+';
+    position: absolute;
+    right: 20px;
+    font-size: 2.5rem;
+    transition: transform 0.3s;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.faq input:checked+label::after {
+    content: '−';
+    transform: translateY(-50%) rotate(45deg);
+}
+
+.answer {
+    max-height: 0;
+    color: white;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    background: #303030;
+    padding: 0 1.25rem;
+}
+
+.faq input:checked~.answer {
+    max-height: 600px;
+    padding-bottom: 1.25rem;
+}
+
+.answer p {
+    margin: 1rem 0;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.footer {
+    max-width: 1000px;
+    margin: auto;
+    padding: 2.5rem 1.25rem;
+    font-size: 14px;
+    color: #757575;
+}
+
+.footer a {
+    color: #757575;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-phone {
+    margin-bottom: 1.25rem;
+    color: #757575;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-lang select {
+    background-color: #000;
+    color: #757575;
+    border: 1px solid #757575;
+    padding: 0.5rem;
+    margin-bottom: 1.25rem;
+    border-radius: 4px;
+}
+
+.footer-country {
+    margin-bottom: 0.75rem;
+}
+
+.footer-note {
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .hero>:nth-child(1) {
+        font-size: 1.8rem;
+    }
+    .hero> :nth-child(2) {
+        font-size: 1.2rem;
+    }
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    .main input {
+        min-width: unset;
+        width: 90%;
+    }
+    .btn-red {
+        font-size: 1rem;
+        padding: 0.5rem 1rem;
+    }
+    .style,
+    .image-row-container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+    .img-box img {
+        width: 150px;
+    }
+    .image-row {
+        gap: 1rem;
+    }
+    .scroll-btn {
+        display: none;
+    }
+    .footer-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .faq label {
+        font-size: 1rem;
+        padding: 1rem;
+    }
+    .answer p {
+        font-size: 1rem;
+    }
+    .faq label::after {
+        font-size: 2rem;
+        right: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    nav img {
+        width: 100px;
+    }
+    .btn {
+        padding: 0.25rem 0.5rem;
+    }
